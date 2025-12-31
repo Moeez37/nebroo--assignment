@@ -18,7 +18,7 @@ A full-stack order management application that integrates with Shopify Admin Gra
 
 ## Estimated Time to Complete
 
-**Total Development Time: ~8-12 hours**
+**Total Development Time: ~8 hours**
 
 Breakdown:
 - **Backend Architecture & Setup**: 2 hours
